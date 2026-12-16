@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.graph_objects as go
 
 # --- PAGE CONFIG ---
-st.set_page_config(page_title="cgpatrakr", page_icon="🎓", layout="wide")
+st.set_page_config(page_title="CgpaTrakr", page_icon="🎓", layout="wide")
 
 # --- SESSION STATE FOR SUBJECT CALCULATOR & SYNCED SGPAS ---
 if "subjects" not in st.session_state:
@@ -19,7 +19,7 @@ if "synced_sgpa" not in st.session_state:
 
 # --- SIDEBAR: THEME & TARGET CONTROLS ---
 with st.sidebar:
-    st.header("⚙️ cgpatrakr Settings")
+    st.header("⚙️ CgpaTrakr Settings")
 
     total_sems = st.number_input(
         "Total Semesters in Degree",
@@ -51,7 +51,7 @@ with st.sidebar:
         custom_color = st.color_picker("Pick Accent Color", "#6366F1")
 
 # --- HEADER ---
-st.title("🎓 cgpatrakr")
+st.title("🎓 CgpaTrakr")
 st.caption("Credit-weighted CGPA tracker, trajectory charts, and subject-wise SGPA/CGPA calculator.")
 
 # --- THREE HORIZONTAL TABS ---
